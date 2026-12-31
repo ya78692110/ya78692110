@@ -4,42 +4,19 @@
 
 <a href="https://ya78692110.github.io/"><img src="./globe.svg" width="100%" alt="Yasir Alee. Visit my website." /></a>
 
-`HTML` · `CSS` · `JavaScript` · `Node.js` · `Electron` · `MS Access` · `C` · `C++`
+HTML · CSS · JavaScript · Node.js · Electron · MS Access · C · C++
 
-### 🎒 Student Toolkit
-<sub>Chhoti magar kaam ki cheezein. Kholne ke liye click karein.</sub>
+📡 Aap ke liye aik message raaste mein hai 
+
+<img src="./packets.svg" width="100%" alt="Data packets alag raaston se aa kar SEEKHTE RAHO banate hain" />
 
 </div>
 
-<details>
-<summary><b>⌨️ VS Code shortcuts jo time bachate hain</b></summary>
+<details> <summary><b>🤔 Letters ulti seedhi tarteeb mein kyun pohanchte hain?</b></summary>
 
-| Shortcut (Windows) | Kaam |
-|---|---|
-| `Ctrl + P` | File foran kholein |
-| `Ctrl + D` | Agla same word select karein |
-| `Alt + ↑ / ↓` | Line upar neeche karein |
-| `Shift + Alt + ↓` | Line copy karein |
-| `Ctrl + /` | Comment lagayein ya hatayein |
+<br>
+
+Network mein data chhote hisson (packets) mein jata hai, aur har packet alag raasta le sakta hai. TCP har hisse par number rakhta hai, is liye receiver unhein sahi tarteeb mein jor leta hai.
 
 </details>
 
-<details>
-<summary><b>🌿 Git ki zaroori commands</b></summary>
-
-```bash
-git clone <url>          # project download karein
-git status               # kya badla hai
-git add .                # changes chunein
-git commit -m "message"  # changes save karein
-git push                 # GitHub par bhejein
-```
-
-</details>
-
-<details>
-<summary><b>🌐 HTML starter template</b></summary>
-
-```html
-<!DOCTYPE html>
-<html lang="en">
