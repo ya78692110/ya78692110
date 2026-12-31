@@ -6,17 +6,19 @@
 
 HTML · CSS · JavaScript · Node.js · Electron · MS Access · C · C++
 
-📡 Aap ke liye aik message raaste mein hai 
+👨‍💻 Mere bare mein 
 
-<img src="./packets.svg" width="100%" alt="Data packets alag raaston se aa kar SEEKHTE RAHO banate hain" />
+Main Yasir Alee hoon, D.I.T ka student aur web & desktop developer.<br> Har roz kuch naya seekhta hoon, aur seekhte seekhte banata hoon.
+
+<table> <tr> <td width="50%" align="center"> <h3>🌐 Websites</h3> HTML, CSS aur JavaScript se<br>web ke liye kaam </td> <td width="50%" align="center"> <h3>🖥️ Desktop Apps</h3> Node.js aur Electron se<br>desktop software </td> </tr> <tr> <td align="center"> <h3>🗄️ Databases</h3> Microsoft Access<br>ke saath kaam </td> <td align="center"> <h3>⚙️ Programming</h3> C aur C++<br>ki practice </td> </tr> </table>
+
+📚 Abhi seekh raha hoon 
+
+Diploma in Information Technology (D.I.T)
+
+🤝 Raabta 
+
+<a href="https://ya78692110.github.io/"><img src="https://img.shields.io/badge/Website-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://github.com/ya78692110"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
-
-<details> <summary><b>🤔 Letters ulti seedhi tarteeb mein kyun pohanchte hain?</b></summary>
-
-<br>
-
-Network mein data chhote hisson (packets) mein jata hai, aur har packet alag raasta le sakta hai. TCP har hisse par number rakhta hai, is liye receiver unhein sahi tarteeb mein jor leta hai.
-
-</details>
 
