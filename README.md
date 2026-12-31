@@ -1,44 +1,45 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=F472B6&center=true&vCenter=true&width=420&lines=Ruko!+%F0%9F%91%80+Scroll+se+pehle...;Kya+aap+coder+ho%3F+%F0%9F%A4%94;Neeche+challenge+try+karo+%F0%9F%8E%AE" alt="Challenge try karo" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=420&lines=Assalam-o-Alaikum+%F0%9F%91%8B;Still+learning%2C+happy+to+share+%F0%9F%8C%B1" alt="Still learning, happy to share" />
 
 <a href="https://ya78692110.github.io/"><img src="./globe.svg" width="100%" alt="Yasir Alee. Visit my website." /></a>
 
 `HTML` · `CSS` · `JavaScript` · `Node.js` · `Electron` · `MS Access` · `C` · `C++`
 
-### 🎮 60 Second Coder Challenge
+### 🎒 Student Toolkit
+<sub>Chhoti magar kaam ki cheezein. Kholne ke liye click karein.</sub>
 
 </div>
 
 <details>
-<summary><b>🟢 Level 1: HTML ka matlab kya hai?</b> (click for answer)</summary>
+<summary><b>⌨️ VS Code shortcuts jo time bachate hain</b></summary>
 
-> ✅ **HyperText Markup Language**. Sahi bataya? Level 2 par chalo 🔥
+| Shortcut (Windows) | Kaam |
+|---|---|
+| `Ctrl + P` | File foran kholein |
+| `Ctrl + D` | Agla same word select karein |
+| `Alt + ↑ / ↓` | Line upar neeche karein |
+| `Shift + Alt + ↓` | Line copy karein |
+| `Ctrl + /` | Comment lagayein ya hatayein |
 
 </details>
 
 <details>
-<summary><b>🟡 Level 2: Ye C++ code kya print karega?</b></summary>
+<summary><b>🌿 Git ki zaroori commands</b></summary>
 
-```cpp
-int x = 5;
-cout << x++ + 1;
+```bash
+git clone <url>          # project download karein
+git status               # kya badla hai
+git add .                # changes chunein
+git commit -m "message"  # changes save karein
+git push                 # GitHub par bhejein
 ```
 
-<details>
-<summary>👉 Jawab dekho</summary>
-
-> ✅ **6**. Pehle purani value (5) use hoti hai, phir x barhta hai 😎
-
-</details>
 </details>
 
 <details>
-<summary><b>🔴 Secret Level: isay mat kholna 🤫</b></summary>
+<summary><b>🌐 HTML starter template</b></summary>
 
-> 🎉 Pata tha aap khologe! Curious log hi achhe coder bante hain.
-> **Inaam:** [meri 3D website dekho ✨](https://ya78692110.github.io/)
-
-</details>
-
-<div
+```html
+<!DOCTYPE html>
+<html lang="en">
